@@ -1,6 +1,10 @@
-# BoraVer
+# BoraVer: transmitir a tela para os amigos sem as vozes do Discord
 
-Transmita a sua tela para os amigos **sem as vozes do Discord**. Você continua na chamada com a galera, e quem assiste ouve só o jogo, o vídeo ou a música, sem eco.
+**BoraVer** é um programa gratuito para Windows que **transmite a sua tela e o som do PC para os amigos sem levar junto as vozes da chamada do Discord**. Você continua conversando com a galera no Discord, e quem assiste ouve só o jogo, o filme, o vídeo ou a música, **sem eco e sem ouvir a própria voz de volta**.
+
+É a solução para o problema mais comum do compartilhamento de tela no Discord: quando você transmite o som do computador, as vozes da chamada vão junto e todo mundo se ouve duas vezes. O BoraVer captura o áudio de todos os programas, **menos o Discord**.
+
+**[⬇ Baixar o BoraVer para Windows](https://github.com/SDD-Projects/BoraVer/releases/latest/download/BoraVer-Atualizador.exe)**
 
 - Até 10 amigos assistindo ao mesmo tempo, cada um com só um código de 6 letras.
 - Imagem em até 1080p a 30 quadros por segundo, com som estéreo.
@@ -71,6 +75,32 @@ Depois de cada atualização, a tela **Novidades** mostra o que mudou. Ela tamb�
 - A imagem e o som vão direto do seu computador para o de cada amigo.
 - Para os computadores se encontrarem, o BoraVer troca mensagens criptografadas por um serviço público, com uma chave que só quem tem o código consegue usar. Essas mensagens não ficam guardadas.
 - Para se atualizar, o BoraVer consulta só este repositório no GitHub, informando apenas a versão do app.
+
+## Perguntas frequentes
+
+**Como compartilhar a tela no Discord sem o som da chamada ir junto?**
+O compartilhamento do próprio Discord leva o som do computador inteiro, com as vozes da chamada. Com o BoraVer, você transmite a tela por fora do Discord e continua na chamada só para conversar: o som da transmissão sai sem as vozes.
+
+**Como acabar com o eco ao transmitir o som do PC?**
+O eco acontece quando as vozes da chamada voltam pela transmissão. O BoraVer deixa todos os processos do Discord fora da captura de áudio (versões normal, PTB e Canary), então ninguém se ouve de volta.
+
+**Dá para assistir filme ou série junto com os amigos?**
+Sim. Transmita a janela do player ou do navegador, e cada amigo assiste com o próprio controle de volume, inclusive em tela cheia. Serviços com proteção contra cópia, como alguns streamings pagos, podem aparecer em preto em qualquer captura de tela, inclusive no BoraVer.
+
+**Serve para transmitir jogos?**
+Sim, em até 1080p a 30 quadros por segundo. Use o jogo em modo janela sem bordas, porque a tela cheia exclusiva congela a imagem.
+
+**Funciona com a Radmin VPN?**
+Sim. Com os amigos na mesma rede da Radmin, o BoraVer conecta por ela sozinho, o que ajuda quando a internet de alguém bloqueia a conexão direta.
+
+**É grátis? Precisa de conta?**
+É gratuito, não tem anúncios e não precisa de conta, cadastro nem senha de administrador.
+
+**Funciona no Windows 10?**
+No Windows 10 você assiste normalmente. Para transmitir deixando as vozes do Discord de fora, é preciso o Windows 11, que tem a captura de áudio por programa.
+
+**Funciona no celular, no Mac ou no Linux?**
+Não. Por enquanto, o BoraVer é só para Windows, tanto para transmitir quanto para assistir.
 
 ## Desinstalar
 
